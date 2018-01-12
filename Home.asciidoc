@@ -1,0 +1,4 @@
+== アルゴリズム
+
+* https://github.com/monman53/online_judge/wiki/%E3%83%80%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%A9%E6%B3%95[ダイクストラ法]
+* https://github.com/monman53/online_judge/wiki/%E4%BA%8C%E5%88%86%E6%8E%A2%E7%B4%A2[二分探索]
