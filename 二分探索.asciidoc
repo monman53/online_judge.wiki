@@ -1,3 +1,18 @@
+[source,cpp]
+----
+int ok = 1;
+int ng = 10000;
+while(ng-ok>1){
+    int m = (ok+ng)/2;
+    if(valid(m)){
+        ok = m;
+    }else{
+        ng = m;
+    }
+}
+int ans = ok;
+----
+
 == 問題
 
 * ABC020C 壁抜け
