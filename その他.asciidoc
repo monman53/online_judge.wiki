@@ -1,4 +1,4 @@
-== 1からnまでを書きだす時に1≦m≦9を書く回数
+== 1からnまでを書いた時に1≦m≦9を書く回数
 
 [source,cpp]
 ----
@@ -6,7 +6,7 @@ long long count(long long n, int m) {
     long long res = 0;
     for(long long i=10;i<=n*10;i*=10){
         res += n/i*i/10;
-        res += min(max(n%i+1-i*m/10, 0LL), i/10);
+        res += min(max(n%i+1-i*m/10, 0LL), i*m/10);
     }
     return res;
 }
