@@ -1,3 +1,9 @@
 == 木DP
 
 * ABC036D 塗り絵
+
+== その他典型
+
+=== ☆
+
+* AtCoder wupc2012-closed D 三角形パズル
