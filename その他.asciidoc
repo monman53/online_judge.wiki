@@ -1,6 +1,6 @@
-== 1からnまでを書きだす時に1<=m<=9を書く回数
+== 1からnまでを書きだす時に1≦m≦9を書く回数
 
-[souce,cpp]
+[source,cpp]
 ----
 long long count(long long n, int m) {
     long long res = 0;
