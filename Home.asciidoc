@@ -2,7 +2,8 @@
 
 == アルゴリズム
 
-* https://github.com/monman53/online_judge/wiki/%E3%83%80%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%A9%E6%B3%95[ダイクストラ法]
+* グラフ
+** https://github.com/monman53/online_judge/wiki/%E3%83%80%E3%82%A4%E3%82%AF%E3%82%B9%E3%83%88%E3%83%A9%E6%B3%95[ダイクストラ法]
 * https://github.com/monman53/online_judge/wiki/%E4%BA%8C%E5%88%86%E6%8E%A2%E7%B4%A2[二分探索]
 * https://github.com/monman53/online_judge/wiki/%E4%B8%89%E5%88%86%E6%8E%A2%E7%B4%A2[三分探索]
 * https://github.com/monman53/online_judge/wiki/1%E6%AC%A1%E5%85%83%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88%E6%9C%A8[1次元セグメント木]
