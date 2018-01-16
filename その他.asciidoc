@@ -30,7 +30,6 @@ int month(int y, int m) {
     if(m == 12) return 31;
     return 0;
 }
-//}}}
 ----
 
 == 1からnまでを書いた時に1≦m≦9を書く回数
