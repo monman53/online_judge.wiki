@@ -1,9 +1,10 @@
-== 木DP
+== 桁DP
+pekempeyさんの http://pekempey.hatenablog.com/entry/2015/12/09/000603[桁DP入門 pekempeyのブログ] がわかりやすい．
 
+* ABC007D 禁止された数字
+
+== 木DP
 * ABC036D 塗り絵
 
-== その他典型
-
-=== ☆
-
+== その他
 * AtCoder wupc2012-closed D 三角形パズル
