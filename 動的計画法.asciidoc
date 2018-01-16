@@ -2,6 +2,7 @@
 pekempeyさんの http://pekempey.hatenablog.com/entry/2015/12/09/000603[桁DP入門 pekempeyのブログ] がわかりやすい．
 
 * ABC007D 禁止された数字
+* AtCoder Typical DP Contest E 数
 
 == 木DP
 * ABC036D 塗り絵
