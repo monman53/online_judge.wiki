@@ -81,5 +81,4 @@ long long count(long long n, int m) {
 }
 ----
 
-=== 問題
-* ABC029D 1
+* [ABC029D] 1
