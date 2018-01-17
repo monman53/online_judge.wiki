@@ -1,2 +1,2 @@
 == クラスカル法
-* CodeFestival 2016 qualB "Gr-idian MST"
+* [CodeFestival 2016 qualB] Gr-idian MST
