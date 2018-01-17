@@ -1,2 +1,2 @@
-== クラスカル法
+* [ARC076D] Built?
 * [CodeFestival 2016 qualB] Gr-idian MST
