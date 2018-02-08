@@ -1,5 +1,0 @@
-== 文字列
-* ABC041A 添字
-
-== 条件分岐
-* ABC042A[https://beta.atcoder.jp/contests/abc043/tasks/abc043_a] 和風いろはちゃんイージー
