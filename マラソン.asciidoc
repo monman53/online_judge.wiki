@@ -1,10 +1,16 @@
 == 乱数の作り方
 
-.0-9のランダムな整数をつくる方法．
 [source,cpp]
 ----
-random_device rnd;
-cout << rnd()%10 << endl;
+random_device seed;
+mt19937 engine(seed());
+
+// 0-9のランダムな整数をつくる方法．
+cout << engine()%10 << endl;
+
+// 0.0-1.0の一様分布
+uniform_real_distribution<> dist(0.0, 1.0);
+cout << dist(engine) << endl;
 ----
 
 .より高速な乱数生成器
