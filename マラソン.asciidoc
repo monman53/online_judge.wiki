@@ -25,10 +25,8 @@ inline uint32_t xor128(void){
 
 [source,cpp]
 ----
-int main() {
-    clock_t start = clock();
-    ...
-    clock_t end = clock();
-    double sec = (double)(end - start)/CLOCKS_PER_SEC;
-}
+clock_t start = clock();
+...
+clock_t end = clock();
+double sec = (double)(end - start)/CLOCKS_PER_SEC;
 ----
