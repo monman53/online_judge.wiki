@@ -1,0 +1,31 @@
+[source,cpp]
+----
+// 座標圧縮 {{{
+// O(N*log(N))
+template <typename T>
+vector<int> compress(vector<T> v){
+    int n = v.size();
+    vector<int> res(n);
+
+    auto u = v;
+    sort(u.begin(), u.end());
+    map<T, int> m;
+
+    T b = u[0];
+    int now = 0;
+    inc(i, 0, n){
+        if(b != u[i]) now++;
+        m[u[i]] = now;
+        b = u[i];
+    }
+
+    inc(i, 0, n){
+        res[i] = m[v[i]];
+    }
+
+    return res;
+}// }}}
+----
+
+== 問題
+* [ARC075E] Meaningful Mean
